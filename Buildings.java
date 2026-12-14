@@ -6,10 +6,10 @@ import java.util.ArrayList;
 //parent, sheep, scientist, somthing, shadow government
 public class Buildings{
     private String buildname = "";
-    public int buildcost = 0;
+    public BigInteger buildcost = BigInteger.ZERO;
     public BigInteger buildgen = BigInteger.ZERO;
     private int number = 0;
-    public Buildings(String name, int cost, BigInteger gen){
+    public Buildings(String name, BigInteger cost, BigInteger gen){
         buildname = name;
         buildcost = cost;
         buildgen = gen;
@@ -17,10 +17,10 @@ public class Buildings{
     
     public void purchase(){
         number++;
-        buildcost*=1.1;
+        buildcost=buildcost.add(buildcost.divide(BigInteger.TEN));
     }
 
-    public int getCost(){
+    public BigInteger getCost(){
         return buildcost;
     }
 
