@@ -86,7 +86,7 @@ public class mainFace extends JFrame implements ActionListener, MouseListener{
         try {
             javax.swing.SwingUtilities.invokeAndWait(new Runnable() {
                 public void run() {
-                    createGUI();
+                    createGUI(0);
                 }
             });
         } catch (Exception e) {
@@ -118,7 +118,7 @@ public class mainFace extends JFrame implements ActionListener, MouseListener{
 
     //#############################GRAPHICS STUFF###################################
     
-    public void createGUI() {
+    public void createGUI(int a) {
         addMouseListener (this);
         setMaximumSize(new Dimension(WIDTH, HEIGHT));
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
