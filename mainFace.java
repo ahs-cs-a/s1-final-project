@@ -142,6 +142,7 @@ public class mainFace extends JFrame implements ActionListener, MouseListener{
         //Font f = new Font(Font.SANS_SERIF,Font.BOLD, 16);
         //textArea.setFont(f);
         System.out.println("here2");
+        System.out.println(a);
 
         //c.fill = BorderLayout.NORTH;
 
