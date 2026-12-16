@@ -50,6 +50,7 @@ public class mainFace extends JFrame implements ActionListener, MouseListener{
 
     private static final String imageBase = "images/";
     
+    //RUN HERE VVVVV
     public static void main(String[] args) {
 		mainFace mf = new mainFace();
 		mf.setImage("cc.jpeg");
